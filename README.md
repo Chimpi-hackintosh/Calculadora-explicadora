@@ -1,47 +1,31 @@
-# Calculadora-explicadora v0.1-beta
+# Calculadora-explicadora
 
-Calculadora em Python com CustomTkinter que mostra o passo a passo de cada conta.
+Uma calculadora que não mostra só o resultado: ela explica como chegou até ele.
 
-## Recursos
+Feita em Python com CustomTkinter, divide cada conta em passos, na ordem correta das operações, com uma explicação curta em português. É útil para quem está estudando matemática ou quer conferir um cálculo.
 
-- Soma, subtração, multiplicação, divisão, potência e raiz quadrada
-- Parênteses e porcentagem (`200+10%` = 220)
-- Explicação de cada passo
-- Prévia do resultado e histórico
-- Atalhos: Enter calcula, Esc limpa
+## Exemplo
+
+Para a conta `2+3×4`:
+
+1. **Multiplicação:** 3 × 4 = 12
+2. **Adição:** 2 + 12 = 14
+
+**Resultado:** 14
+
+## Destaques
+
+- Operações básicas, potência, raiz quadrada, porcentagem e parênteses
+- Prévia do resultado enquanto você digita
+- Histórico das contas feitas
 - Tema claro e escuro
+- Mensagens de erro em português
 
-## Como rodar
+## Tecnologias
 
-Precisa do Python 3 com Tkinter. Abra o terminal na pasta do projeto.
+- Python 3
+- CustomTkinter
 
-### Windows (CMD)
-
-```bat
-py -m pip install -r requirements.txt
-py calculadora.py
-```
-
-### macOS
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python calculadora.py
-```
-
-Se faltar o `tkinter` (Homebrew): `brew install python-tk`
-
-### Linux (Ubuntu, Debian, Mint)
-
-```bash
-sudo apt install python3 python3-venv python3-tk
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python calculadora.py
-```
 ## Status
 
-Versão beta: pode ter erros. Se encontrar algum, abra uma issue.
+Versão **v0.0.1-beta**, em desenvolvimento.
